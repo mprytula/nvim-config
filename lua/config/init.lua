@@ -1,0 +1,6 @@
+require("config.lazy")
+require("config.mason")
+require("config.nvim-treesitter")
+require("config.conform")
+require("config.harpoon")
+require("config.leetcode")
